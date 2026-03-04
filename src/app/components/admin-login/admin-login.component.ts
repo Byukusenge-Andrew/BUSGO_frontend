@@ -42,6 +42,8 @@ import { AuthService } from '../../services/auth.service';
     </div>
   `,
   styles: [`
+    @use "sass:color";
+
     .login-container {
       display: flex;
       justify-content: center;
@@ -105,7 +107,7 @@ import { AuthService } from '../../services/auth.service';
       transition: background-color 0.3s ease;
 
       &:hover {
-        background-color: darken(#ff4c30, 10%);
+        background-color: color.adjust(#ff4c30, $lightness: -10%);
       }
 
       &:disabled {
